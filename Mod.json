@@ -1,0 +1,11 @@
+{
+    "geode": "5.1.12",
+    "gd": {
+        "ios": "2.2081"
+    },
+    "id": "yourname.quantum-generator",
+    "name": "Quantum Level Generator",
+    "version": "v1.0.0",
+    "developer": "YourName",
+    "description": "Generates a vanilla-compatible quantum random teleport start in the editor."
+}
