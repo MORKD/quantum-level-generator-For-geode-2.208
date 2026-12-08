@@ -3,9 +3,9 @@
     "gd": {
         "ios": "2.2081"
     },
-    "id": "yourname.quantum-generator",
+    "id": "morkd.quantum-generator",
     "name": "Quantum Level Generator",
     "version": "v1.0.0",
-    "developer": "YourName",
+    "developer": "MORKD",
     "description": "Generates a vanilla-compatible quantum random teleport start in the editor."
 }
